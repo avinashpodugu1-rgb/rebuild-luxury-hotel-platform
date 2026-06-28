@@ -1,0 +1,57 @@
+{
+  "status": "success",
+  "count": 4,
+  "timestamp": "2026-03-31T12:00:00Z",
+  "currency": "INR",
+  "gst_rate": 0.18,
+  "data": [
+    {
+      "id": "room-101",
+      "name": "The Royal Grand Suite",
+      "type": "Presidential Suite",
+      "pricePerNight": 105000,
+      "basePrice": 88983.05,
+      "gstAmount": 16016.95,
+      "capacity": 4,
+      "sizeSqm": 145,
+      "rating": 4.98,
+      "status": "Available"
+    },
+    {
+      "id": "room-102",
+      "name": "Imperial Penthouse Loft",
+      "type": "Penthouse",
+      "pricePerNight": 82000,
+      "basePrice": 69491.53,
+      "gstAmount": 12508.47,
+      "capacity": 3,
+      "sizeSqm": 110,
+      "rating": 4.95,
+      "status": "Available"
+    },
+    {
+      "id": "room-103",
+      "name": "Elysian Deluxe Sanctuary",
+      "type": "Deluxe Suite",
+      "pricePerNight": 55000,
+      "basePrice": 46610.17,
+      "gstAmount": 8389.83,
+      "capacity": 2,
+      "sizeSqm": 75,
+      "rating": 4.91,
+      "status": "Available"
+    },
+    {
+      "id": "room-104",
+      "name": "Verdant Garden Pavilion Villa",
+      "type": "Villa Suite",
+      "pricePerNight": 44000,
+      "basePrice": 37288.14,
+      "gstAmount": 6711.86,
+      "capacity": 2,
+      "sizeSqm": 68,
+      "rating": 4.88,
+      "status": "Available"
+    }
+  ]
+}
